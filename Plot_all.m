@@ -1,0 +1,16 @@
+function Plot_all
+root=fileparts(mfilename('fullpath'));
+addpath(root); Setup;
+Plot_converge_FDBF_1;
+Plot_converge_FDBF_2;
+Plot_converge_HBF_continues_1;
+Plot_converge_HBF_continues_2;
+Plot_converge_HBF_discrete_1;
+Plot_converge_HBF_discrete_2;
+Plot_Beampattern_continuous_Nrf4;
+Plot_Beampattern_continuous_Nrf8;
+Plot_Beampattern_1bit;
+Plot_Beampattern_5bit;
+Plot_FDBF_SCA_ADMM_CVX;
+Plot_FDBF_SCA_ADMM_CVX_runtime;
+end
