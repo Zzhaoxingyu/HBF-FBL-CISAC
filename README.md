@@ -2,9 +2,7 @@
 
 The code for the paper:
 
-Xingyu Zhao, Yanze Han, Min Li, Ming-Min Zhao, and Min-Jian Zhao, “Hybrid Beamforming for Covert Millimeter-Wave Integrated Sensing and Communication with Finite Blocklength*.
-
-*Note:* This repository provides implementations of all algorithms considered in the paper and representative simulation figures. The remaining results can be reproduced by extending the provided implementations and simulation settings.
+X. Zhao, Y. Han, M. Li, M.-M. Zhao, and M.-J. Zhao, “Hybrid Beamforming for Covert Millimeter-Wave Integrated Sensing and Communication with Finite Blocklength,” submitted to an IEEE Transactions journal.
 
 ## Running the simulations
 
