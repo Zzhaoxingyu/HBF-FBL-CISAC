@@ -1,4 +1,4 @@
-# Hybrid Beamforming for Covert mmWave ISAC with Finite Blocklength: A PDD-REPO Framework
+# Hybrid Beamforming for Covert Millimeter-Wave Integrated Sensing and Communication with Finite Blocklength
 
 The code for the paper:
 
